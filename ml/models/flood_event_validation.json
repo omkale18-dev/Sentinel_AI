@@ -1,0 +1,95 @@
+{
+  "total_events": 30,
+  "skipped_events": 0,
+  "pre_event_window_days": 14,
+  "optimal_threshold": 0.05,
+  "optimal_hit_rate": 0.5333,
+  "per_threshold": {
+    "0.05": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 246.0
+    },
+    "0.1": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 228.0
+    },
+    "0.15": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 226.5
+    },
+    "0.2": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 226.5
+    },
+    "0.25": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 223.5
+    },
+    "0.3": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 223.5
+    },
+    "0.4": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 223.5
+    },
+    "0.5": {
+      "hits": 16,
+      "total": 30,
+      "hit_rate": 0.5333,
+      "avg_lead_hours": 223.5
+    }
+  },
+  "per_river": {
+    "Brahmaputra": {
+      "hits": 10,
+      "total": 12,
+      "hit_rate": 0.8333,
+      "avg_lead_hours": 230.4
+    },
+    "Barak": {
+      "hits": 0,
+      "total": 4,
+      "hit_rate": 0.0,
+      "avg_lead_hours": 0
+    },
+    "Kosi": {
+      "hits": 5,
+      "total": 5,
+      "hit_rate": 1.0,
+      "avg_lead_hours": 307.2
+    },
+    "Gandak": {
+      "hits": 1,
+      "total": 3,
+      "hit_rate": 0.3333,
+      "avg_lead_hours": 96.0
+    },
+    "Bagmati": {
+      "hits": 0,
+      "total": 3,
+      "hit_rate": 0.0,
+      "avg_lead_hours": 0
+    },
+    "Mahananda": {
+      "hits": 0,
+      "total": 3,
+      "hit_rate": 0.0,
+      "avg_lead_hours": 0
+    }
+  }
+}

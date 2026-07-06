@@ -1,0 +1,92 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.stats
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# virtualenv
+.venv/
+venv/
+ENV/
+env/
+/bin/
+/lib/
+/include/
+/pip-selfcheck.json
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project-specific ignores
+# Ignore logs (except .gitkeep)
+logs/*.log
+logs/ingestion_health_state.json
+
+# Ignore raw data downloads and prepared training data
+data/raw/*
+data/training/*
+
+# Ignore downloaded geonames files if any
+data/IN.txt
+data/IN.zip
+
+# Ignore OSM cached roads and villages (too large for Git)
+data/road_cache/*.json
+data/village_cache/*.json
+
+# Keep gitkeep files
+!data/raw/.gitkeep
+!data/training/.gitkeep
+!data/road_cache/.gitkeep
+!data/village_cache/.gitkeep
+!logs/.gitkeep

@@ -1,0 +1,207 @@
+{
+  "trained_at": "2026-07-06T15:16:31.835838",
+  "n_train": 18889,
+  "n_test": 4740,
+  "features": [
+    "upstream_discharge",
+    "upstream_discharge_change_1d",
+    "upstream_discharge_change_3d",
+    "upstream_discharge_change_7d",
+    "upstream_discharge_rolling_mean_7d",
+    "upstream_discharge_rolling_max_7d",
+    "catchment_rainfall_1d",
+    "catchment_rainfall_3d",
+    "catchment_rainfall_7d",
+    "soil_moisture",
+    "temperature",
+    "day_of_year_sin",
+    "day_of_year_cos",
+    "downstream_discharge_current"
+  ],
+  "model_type": "xgboost",
+  "regression": {
+    "mae": 482.04527679818295,
+    "rmse": 1197.2787548346328,
+    "r2": 0.989704941284718,
+    "feature_importance": {
+      "upstream_discharge": 0.06893537193536758,
+      "upstream_discharge_change_1d": 0.010433374904096127,
+      "upstream_discharge_change_3d": 0.0035955423954874277,
+      "upstream_discharge_change_7d": 0.002722708275541663,
+      "upstream_discharge_rolling_mean_7d": 0.03285603225231171,
+      "upstream_discharge_rolling_max_7d": 0.010777459479868412,
+      "catchment_rainfall_1d": 0.0026136196684092283,
+      "catchment_rainfall_3d": 0.003281012875959277,
+      "catchment_rainfall_7d": 0.020060639828443527,
+      "soil_moisture": 0.003149217925965786,
+      "temperature": 0.011434153653681278,
+      "day_of_year_sin": 0.00739528052508831,
+      "day_of_year_cos": 0.004145754501223564,
+      "downstream_discharge_current": 0.8185998201370239
+    }
+  },
+  "classification": {
+    "auc": 0.9985389743409655,
+    "precision": 0.9751166407465007,
+    "recall": 0.9330357142857143,
+    "f1": 0.9536121673003802
+  },
+  "persistence_baseline": {
+    "mae": 655.0881181434598,
+    "rmse": 1690.040273924236
+  },
+  "skill_score": 0.26415200726840493,
+  "quantile_models": {
+    "quantile_0.1": {
+      "mae": 669.830666825882
+    },
+    "quantile_0.9": {
+      "mae": 806.9335612002184
+    },
+    "coverage": 0.6746835443037975,
+    "average_width": 1267.6990966796875
+  },
+  "per_river": {
+    "Brahmaputra": {
+      "mae": 886.1635094377216,
+      "rmse": 1715.689952735193,
+      "n_samples": 2186
+    },
+    "Barak": {
+      "mae": 23.35876553553751,
+      "rmse": 33.3633452673593,
+      "n_samples": 730
+    },
+    "Kosi": {
+      "mae": 340.36678484187723,
+      "rmse": 625.0418425903108,
+      "n_samples": 730
+    },
+    "Gandak": {
+      "mae": 203.1149544986264,
+      "rmse": 449.6105605591361,
+      "n_samples": 364
+    },
+    "Bagmati": {
+      "mae": 13.462783091296886,
+      "rmse": 28.930782577409577,
+      "n_samples": 365
+    },
+    "Mahananda": {
+      "mae": 9.243203701894576,
+      "rmse": 15.797681156839651,
+      "n_samples": 365
+    }
+  },
+  "flood_event_validation": {
+    "total_events": 30,
+    "skipped_events": 0,
+    "pre_event_window_days": 14,
+    "optimal_threshold": 0.05,
+    "optimal_hit_rate": 0.5333,
+    "per_threshold": {
+      "0.05": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 246.0
+      },
+      "0.1": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 228.0
+      },
+      "0.15": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 226.5
+      },
+      "0.2": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 226.5
+      },
+      "0.25": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 223.5
+      },
+      "0.3": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 223.5
+      },
+      "0.4": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 223.5
+      },
+      "0.5": {
+        "hits": 16,
+        "total": 30,
+        "hit_rate": 0.5333,
+        "avg_lead_hours": 223.5
+      }
+    },
+    "per_river": {
+      "Brahmaputra": {
+        "hits": 10,
+        "total": 12,
+        "hit_rate": 0.8333,
+        "avg_lead_hours": 230.4
+      },
+      "Barak": {
+        "hits": 0,
+        "total": 4,
+        "hit_rate": 0.0,
+        "avg_lead_hours": 0
+      },
+      "Kosi": {
+        "hits": 5,
+        "total": 5,
+        "hit_rate": 1.0,
+        "avg_lead_hours": 307.2
+      },
+      "Gandak": {
+        "hits": 1,
+        "total": 3,
+        "hit_rate": 0.3333,
+        "avg_lead_hours": 96.0
+      },
+      "Bagmati": {
+        "hits": 0,
+        "total": 3,
+        "hit_rate": 0.0,
+        "avg_lead_hours": 0
+      },
+      "Mahananda": {
+        "hits": 0,
+        "total": 3,
+        "hit_rate": 0.0,
+        "avg_lead_hours": 0
+      }
+    }
+  },
+  "feature_importance": {
+    "upstream_discharge": 0.06893537193536758,
+    "upstream_discharge_change_1d": 0.010433374904096127,
+    "upstream_discharge_change_3d": 0.0035955423954874277,
+    "upstream_discharge_change_7d": 0.002722708275541663,
+    "upstream_discharge_rolling_mean_7d": 0.03285603225231171,
+    "upstream_discharge_rolling_max_7d": 0.010777459479868412,
+    "catchment_rainfall_1d": 0.0026136196684092283,
+    "catchment_rainfall_3d": 0.003281012875959277,
+    "catchment_rainfall_7d": 0.020060639828443527,
+    "soil_moisture": 0.003149217925965786,
+    "temperature": 0.011434153653681278,
+    "day_of_year_sin": 0.00739528052508831,
+    "day_of_year_cos": 0.004145754501223564,
+    "downstream_discharge_current": 0.8185998201370239
+  }
+}
